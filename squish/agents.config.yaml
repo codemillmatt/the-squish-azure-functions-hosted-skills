@@ -1,0 +1,9 @@
+# Global configuration for every agent in this Function App.
+timeout: 300
+
+system_tools:
+  web_request:
+    allowed_hosts:
+      - wttr.in
+      - api.open-meteo.com
+      - geocoding-api.open-meteo.com

@@ -424,3 +424,13 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# Azure Functions / Hosted Skills local files
+local.settings.json
+.venv/
+.python_packages/
+__azurite_db*__.json
+__blobstorage__/
+__queuestorage__/
+.azure-functions-hosted-skills/
+.azurite/

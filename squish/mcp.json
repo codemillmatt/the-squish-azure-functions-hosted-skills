@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "squish-store": {
+      "type": "http",
+      "url": "$SQUISH_MCP_URL"
+    }
+  }
+}
